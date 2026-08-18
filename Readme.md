@@ -29,6 +29,9 @@ An AI-powered code generator: user describes an app in plain English, an LLM gen
 ```
 
 ---
+## Preview
+<img width="1905" height="932" alt="Screenshot 2026-08-18 111123" src="https://github.com/user-attachments/assets/252df63f-33bc-4ddb-98c7-f8aefe6c2cea" />
+
 
 ## 1. Backend
 
